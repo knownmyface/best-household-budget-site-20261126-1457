@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — Household Budget</title>
+<meta name="description" content="Hearth is a household budget planner: zero-based envelopes, a transactions ledger, bills, savings goals and reports — all on your device, no account needed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4441c'/%3E%3Ctext x='32' y='46' font-size='36' text-anchor='middle' fill='%23fffdf8' font-family='sans-serif' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">&#x1F525;</span>
+    <span class="brand-name">Hearth</span>
+    <span class="brand-sub">household budget</span>
+  </a>
+  <nav class="mainnav" aria-label="Main navigation">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/budget" data-route="budget">Budget</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <div class="month-switch">
+    <button id="prev-month" type="button" aria-label="Previous month">&larr;</button>
+    <span id="month-label">November 2026</span>
+    <button id="next-month" type="button" aria-label="Next month">&rarr;</button>
+  </div>
+</header>
+
+<main id="app" class="page"></main>
+
+<footer class="site-footer">
+  <p>Hearth keeps your household budget on your own device. Your entries are saved in this browser only — nothing is sent anywhere.</p>
+  <p><button id="reset-data" type="button" class="link-button">Reset demo data</button> &middot; <span id="data-note"></span></p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
